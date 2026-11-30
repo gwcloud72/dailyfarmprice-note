@@ -2,11 +2,51 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "farm",
-    "updatedAt": "2026-11-29T03:10:05.159Z",
+    "updatedAt": "2026-11-30T03:36:33.344Z",
     "queryCount": 4,
     "itemCount": 16
   },
   "items": [
+    {
+      "id": "2ce840635b6272e8",
+      "title": "[뉴스 따라잡기] 전국농민대회 \"농산물 가격보장·유통개혁·농협개혁\"...",
+      "summary": "주요 농산물 품목에 대해 매달 발표한 가격 예측 441건 중 199건(45.1%)이 실제 도매가격과 10% 이상 차이를... 주요 농산물의 시장가격이 기준가격 아래로 떨어질 경우에 정부가 생산자에게 그 차액의 전부 또는 일부를...",
+      "source": "youngnong.co.kr",
+      "publishedAt": "2026-11-30T02:04:00.000Z",
+      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72295",
+      "originallink": "https://www.youngnong.co.kr/news/articleView.html?idxno=72295",
+      "keyword": "시장"
+    },
+    {
+      "id": "9f4145ebf3c882f2",
+      "title": "농산물 가격폭락에 농산물가격안정제·수입안정보험 확대 촉구",
+      "summary": "배경은 농산물 가격 하락과 경기침체에 따른 소비 심리 위축이 자리하고 있는 것으로 평가된다. 실제 한국농촌경제연구원과 서울가락동농수산물도매시장 도매가격 동향 자료를 보면 올해 주요 노지채소와 과수는 극심한...",
+      "source": "aflnews.co.kr",
+      "publishedAt": "2026-11-29T22:00:00.000Z",
+      "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=332702",
+      "originallink": "https://www.aflnews.co.kr/news/articleView.html?idxno=332702",
+      "keyword": "시장"
+    },
+    {
+      "id": "ba1a101eb837b4bd",
+      "title": "김장철 본격 돌입…전남광주, 재료 가격 '희비'",
+      "summary": "29일 한국농수산식품유통공사(aT)의 농산물 거래동향 및 가격정보에 따르면 올해 얼갈이배추 4㎏ 상품 기준... 반면 김장 양념에 사용되는 생강은 월평균 가격 하락에도 최근 들어 뚜렷한 상승세를 나타내고 있다. 국산...",
+      "source": "namdonews.com",
+      "publishedAt": "2026-11-29T06:38:00.000Z",
+      "link": "https://www.namdonews.com/news/articleView.html?idxno=930730",
+      "originallink": "https://www.namdonews.com/news/articleView.html?idxno=930730",
+      "keyword": "배추"
+    },
+    {
+      "id": "8c74b943e35d66db",
+      "title": "김장철 무·배추값 폭락…고양 농민들 \"수확할수록 손해\"",
+      "summary": "가격 하락은 농산물 거래에도 영향을 미치고 있다. 판로를 확보하지 못한 농가는 물론 사전에 계약을... 지난해 무·배추 가격 상승으로 다른 작물을 재배하던 농민들까지 무 농사에 뛰어든 것이 올해 공급 과잉의 한...",
+      "source": "shinailbo.co.kr",
+      "publishedAt": "2026-11-29T04:56:00.000Z",
+      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088960",
+      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088960",
+      "keyword": "배추"
+    },
     {
       "id": "5ebd62218f15b9e4",
       "title": "'데이터 경매장' 구축한 대전중앙청과, 우수도매시장 농식품부 장관상",
@@ -125,46 +165,6 @@
       "publishedAt": "2026-11-26T07:18:00.000Z",
       "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261126010010407",
       "originallink": "https://www.asiatoday.co.kr/kn/view.php?key=20261126010010407",
-      "keyword": "배추"
-    },
-    {
-      "id": "7d68737dca4ac782",
-      "title": "쪽파 도매가 61.6% 급락…충남도, 가격안정제 가동",
-      "summary": "쪽파·배추·무 도매가격이 1년 전보다 40% 넘게 떨어진 가운데 충남도가 자체 농산물 가격안정제를 가동해... 도 가격안정제는 주 출하기 시장가격이 최근 5년간 전국 도매시장 평균 가격보다 20% 이상 떨어지면...",
-      "source": "ekn.kr",
-      "publishedAt": "2026-11-26T05:32:00.000Z",
-      "link": "https://www.ekn.kr/web/view.php?key=20261126022545149",
-      "originallink": "https://www.ekn.kr/web/view.php?key=20261126022545149",
-      "keyword": "배추"
-    },
-    {
-      "id": "1a49425446118b56",
-      "title": "충남도, 농산물 가격 하락 피해 농가에 보전금 지원",
-      "summary": "주요 농산물 도매가격은 지난해 같은 기간보다 쪽파 61.6%, 토마토 47.4%, 배추 43.2%, 대추방울토마토 40.7%, 무... 기준 가격은 최근 5년간 전국 도매시장 가격 중 최고·최저 연도를 제외한 3년간의 평균 가격이다. 올해...",
-      "source": "news.tf.co.kr",
-      "publishedAt": "2026-11-26T05:12:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/629/0000555861?sid=102",
-      "originallink": "https://news.tf.co.kr/read/national/2393787.htm",
-      "keyword": "배추"
-    },
-    {
-      "id": "5363007e539f218f",
-      "title": "충남도, 농산물 가격 급락에 '가격안정제' 가동…12월 보전금 지급",
-      "summary": "주요 농산물의 전년 대비 도매가격 하락률은 쪽파 61.6%, 토마토 47.4%, 배추 43.2%, 대추방울토마토 40.7%, 무 40.6... 주 출하기간 평균 도매가격(시장가)이 최근 5년간 전국 도매시장 평균가격(기준가)보다 20% 이상 하락할...",
-      "source": "ccnnews.co.kr",
-      "publishedAt": "2026-11-26T04:10:00.000Z",
-      "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418458",
-      "originallink": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418458",
-      "keyword": "배추"
-    },
-    {
-      "id": "0fe467481557a065",
-      "title": "충남도, 농산물값 하락 걱정 던다…'가격안정제'로 농가 소득 보전",
-      "summary": "쪽파, 배추, 무 등 주요 원예농산물의 가격이 하락세를 보이자 농산물 가격안정제를 본격적으로 시행한다고... 지원 대상은 통합마케팅조직, 지역농협, 도매시장, 공판장, 6차산업 가공원료 출하, 로컬푸드 매장 및...",
-      "source": "gukjenews.com",
-      "publishedAt": "2026-11-26T04:04:00.000Z",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3763863",
-      "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3763863",
       "keyword": "배추"
     }
   ]
