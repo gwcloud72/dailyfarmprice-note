@@ -2,20 +2,130 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "farm",
-    "updatedAt": "2026-12-01T11:04:30.062Z",
+    "updatedAt": "2026-12-02T17:36:24.176Z",
     "queryCount": 4,
     "itemCount": 16
   },
   "items": [
     {
-      "id": "bc533f7229d00f0f",
-      "title": "비료값 36% 급등…농가 지원 끊길라",
-      "summary": "6% 하락했다. 농축산물 판매가격 상승 폭보다 생산비 부담이 커지면서 농가의 경영 여건이 악화된 것이다.... 저하로 농산물 수급에도 영향을 미칠 수 있다는 우려에서다. 한농연은 비료 가격보조뿐 아니라 농산물...",
-      "source": "namdonews.com",
-      "publishedAt": "2026-12-01T09:40:00.000Z",
-      "link": "https://www.namdonews.com/news/articleView.html?idxno=930994",
-      "originallink": "https://www.namdonews.com/news/articleView.html?idxno=930994",
+      "id": "a3ebd81b70aac821",
+      "title": "채소·과일값 떨어지자…지난달 소비자물가 2.7%",
+      "summary": "등 농산물 가격이 크게 내리고 석유 관련 품목의 오름세가 둔화하면서 지난달 소비자물가 상승률이 2.7... 7% 상승했다. 전월 대비로는 0.3% 하락했다. 소비자물가 상승률은 지난 5월 3.1%, 6월 3.2%를 기록한 뒤 7월 2.8%로...",
+      "source": "hankyung.com",
+      "publishedAt": "2026-12-02T13:35:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/015/0005361287?sid=101",
+      "originallink": "https://www.hankyung.com/article/202612023648i",
       "keyword": "수급"
+    },
+    {
+      "id": "73dfc12249151276",
+      "title": "11월 소비자물가 2.7%↑…3개월 연속 둔화",
+      "summary": "농축수산물 물가는 작황 양호 등으로 농산물이 하락해 전체 2.4% 하락했고, 석유류 물가는 전년도 기저효과 등의 영향으로 11.1% 상승했다. 가공식품 물가는 업계 가격인상 등으로 3.2% 상승했고, 개인서비스는 외식...",
+      "source": "korea.kr",
+      "publishedAt": "2026-12-02T08:06:00.000Z",
+      "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977009&call_from=naver_news",
+      "originallink": "https://www.korea.kr/news/policyNewsView.do?newsId=148977009&call_from=naver_news",
+      "keyword": "수급"
+    },
+    {
+      "id": "b4e543e14db29ced",
+      "title": "11월 물가 2.7% 올라…석유류 11.1%↑",
+      "summary": "늘면서 농산물 하락폭이 커졌고, 지난달 코리아그랜드페스티벌 할인 효과로 축산물, 수산물 가격 상승폭도... 품목의 가격 불안 요인과 이상기후, 전염병 등이 농축수산물 품목별 수급에 미치는 영향 등을 사전...",
+      "source": "ekn.kr",
+      "publishedAt": "2026-12-02T05:28:00.000Z",
+      "link": "https://www.ekn.kr/web/view.php?key=20261202025097721",
+      "originallink": "https://www.ekn.kr/web/view.php?key=20261202025097721",
+      "keyword": "수급"
+    },
+    {
+      "id": "6a1b9991f87e2b1e",
+      "title": "11월 소비자물가 2.7% 상승… 석유제품 최고가격제로 0.5%포인트 억제",
+      "summary": "가격 하락과 석유제품 최고가격제 시행 효과에 힘입어 전년 동월 대비 2.7% 상승하며 전월(2.8%)보다... 품목 성질별로 보면 농축수산물 물가는 양호한 작황 등의 영향으로 농산물이 8.3% 떨어지면서 전체적으로 전년...",
+      "source": "mtnews.net",
+      "publishedAt": "2026-12-02T05:06:00.000Z",
+      "link": "https://www.mtnews.net/news/articleView.html?idxno=26725",
+      "originallink": "https://www.mtnews.net/news/articleView.html?idxno=26725",
+      "keyword": "수급"
+    },
+    {
+      "id": "9d160ce631e9df98",
+      "title": "11월 소비자물가 상승률 2.7%로 둔화, 내구재·개인서비스 오름폭 커져 ...",
+      "summary": "11월 소비자물가 상승률이 농산물 가격 하락과 석유류 가격 상승 폭 축소에 힘입어 7개월 만에 가장 낮은... 이와 함께 이상기후와 전염병 등이 농축수산물 품목별로 미치는 영향을 확인하고 선제적 수급 관리에...",
+      "source": "businesspost.co.kr",
+      "publishedAt": "2026-12-02T03:02:00.000Z",
+      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453480",
+      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=453480",
+      "keyword": "수급"
+    },
+    {
+      "id": "5a4f0465851e9589",
+      "title": "장바구니는 숨통, 생활비 부담은 진행형",
+      "summary": "가격이 2.4% 하락해 전체 물가 상승률을 0.19%포인트 끌어내렸다. 특히 채소류가 13.4% 떨어지는 등 농산물... 농축수산물 가격 안정에도 가공식품과 서비스 부문의 상승세가 이어지는 만큼 품목별 수급과 가격 동향을...",
+      "source": "00news.co.kr",
+      "publishedAt": "2026-12-02T02:42:00.000Z",
+      "link": "http://www.00news.co.kr/news/articleView.html?idxno=108530",
+      "originallink": "http://www.00news.co.kr/news/articleView.html?idxno=108530",
+      "keyword": "수급"
+    },
+    {
+      "id": "07babfc180605ad8",
+      "title": "물가 상승률 둔화됐지만... 서민 체감물가는 여전히 ‘高高’",
+      "summary": "이는 농산물과 석유류 등 일부 품목의 가격 하락 및 상승세 둔화 효과를 제외하면 물가 상승 압력이 여전히... 요금의 가격 불안 요인을 사전에 점검하고, 이상기후와 가축전염병 등에 따른 농축수산물 수급 불안에도...",
+      "source": "mediawatch.kr",
+      "publishedAt": "2026-12-02T02:22:00.000Z",
+      "link": "https://www.mediawatch.kr/news/article.html?no=261963",
+      "originallink": "https://www.mediawatch.kr/news/article.html?no=261963",
+      "keyword": "수급"
+    },
+    {
+      "id": "a3f1d97cd5bcc2a9",
+      "title": "석유·외식·가공식품 '들썩'… 11월 소비자물가 2.7% 상승(종합)",
+      "summary": "또 다른 근원물가 지표인 농산물·석유류 제외지수는 2.8% 올랐다. 이 심의관은 \"농·축·수산물 하락세가 전월보다 확대됐고, 석유류 상승률도 완만해졌다\"며 \"이들은 근원물가 지표에 포함되지 않아 역전 현상이...",
+      "source": "newscj.com",
+      "publishedAt": "2026-12-02T02:06:00.000Z",
+      "link": "https://www.newscj.com/news/articleView.html?idxno=3453979",
+      "originallink": "https://www.newscj.com/news/articleView.html?idxno=3453979",
+      "keyword": "수급"
+    },
+    {
+      "id": "ec4de2382edff610",
+      "title": "구리농수산물공사, 출하자 참여형 휴업일 운영 성과 인정… 공영도매시...",
+      "summary": "수상 사례인 ‘출하자 사전협의·정가수의매매 연계형 휴업일 결정 체계’는 도매시장 유통인의 휴업일 확대 요구와 산지 출하자의 가격 하락 우려를 동시에 고려한 것이 특징이다. 공사는 휴업 전후 농산물 반입량이...",
+      "source": "lawissue.co.kr",
+      "publishedAt": "2026-12-02T01:48:00.000Z",
+      "link": "https://www.lawissue.co.kr/view.php?ud=202612012049025485d94aa4ada6_12",
+      "originallink": "https://www.lawissue.co.kr/view.php?ud=202612012049025485d94aa4ada6_12",
+      "keyword": "시장"
+    },
+    {
+      "id": "9f192e3744dcbbfe",
+      "title": "11월 물가 2.7%↑, 가공식품·석유류 상승…근원물가 2.9%로 더 올라(종...",
+      "summary": "10월(-1.7%)보다 하락 폭이 커지면서 전체 물가 상승률을 0.19%p 낮췄다. 농산물은 8.3% 내렸다. 채소류 하락 폭이 10월 11.2%에서 11월 13.4%로 커졌다. 배추(-27.4%)와 토마토(-28.0%) 가격이 1년 전보다 20% 넘게 떨어졌고 사과...",
+      "source": "news1.kr",
+      "publishedAt": "2026-12-02T01:34:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/421/0009321987?sid=101",
+      "originallink": "https://www.news1.kr/economy/trend/6373025",
+      "keyword": "배추"
+    },
+    {
+      "id": "f84f1a47c220528d",
+      "title": "권대영 재경부 제1차관 \"물가관리에 고삐…민생밀접 품목 가격 불안요인...",
+      "summary": "권 차관은 “11월 소비자물가는 농산물 작황 호조 등에 힘입어 농축수산물 가격이 낮은 수준을 유지했으나, 내구재와 가공식품 등의 가격상승 영향으로 전년 동월 대비 2.7% 상승했다”며 “지난달보다 상승폭이 하락했지...",
+      "source": "taxtimes.co.kr",
+      "publishedAt": "2026-12-02T00:44:00.000Z",
+      "link": "https://www.taxtimes.co.kr/news/article.html?no=278059",
+      "originallink": "https://www.taxtimes.co.kr/news/article.html?no=278059",
+      "keyword": "수급"
+    },
+    {
+      "id": "f9968c4b920c177a",
+      "title": "중국산 양파 수입가격 '저가 신고' 의혹",
+      "summary": "한국양파생산자협의회, 전국양파생산자협회, 한국양파연합회, 한국농산물냉장협회 등은 1일 공동 성명을... 11월 중순 이후 가락동 농수산물도매시장의 양파 도매가격(1kg, 상품)이 1400원대에 이르자 다시 수입 양파가...",
+      "source": "agrinet.co.kr",
+      "publishedAt": "2026-12-01T11:22:00.000Z",
+      "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409361",
+      "originallink": "https://www.agrinet.co.kr/news/articleView.html?idxno=409361",
+      "keyword": "양파"
     },
     {
       "id": "6c4d2df67d13c2bf",
@@ -56,116 +166,6 @@
       "link": "https://www.newstnt.com/news/articleView.html?idxno=731589",
       "originallink": "https://www.newstnt.com/news/articleView.html?idxno=731589",
       "keyword": "시장"
-    },
-    {
-      "id": "f3e96475150a5a4a",
-      "title": "'100% 국산 포도·깐깐한 품질관리'…국가 인증으로 날개 단 한국 와인",
-      "summary": "한국농촌경제연구원에 따르면 올해 10월 가락시장 상품 기준 도매가격은 전년 동월 대비 캠벨얼리 27.2... 국립농산물품질관리원(농관원)이 지정한 인증기관인 한국식품연구원이 탁주·과실주 등 8개 주종을 대상으로...",
-      "source": "newsfarm.co.kr",
-      "publishedAt": "2026-12-01T04:30:00.000Z",
-      "link": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103121",
-      "originallink": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103121",
-      "keyword": "시장"
-    },
-    {
-      "id": "22be7638514a8e54",
-      "title": "대아청과, 고창 김장 농산물 소비촉진 위한 나눔행사 개최",
-      "summary": "- 가락시장 대아청과, 고창 농산물 소비촉진으로 생산농가에 힘 보태 - 김장 꾸러미 170세트 전달, 지역사회 나눔 실천 서울 가락시장 도매시장법인 대아청과(대표이사 이상용)는 11월 26일 경기 수원시 아브뉴프랑 광교에서...",
-      "source": "kenews.co.kr",
-      "publishedAt": "2026-11-30T22:46:00.000Z",
-      "link": "https://www.kenews.co.kr/news/article.html?no=90270",
-      "originallink": "https://www.kenews.co.kr/news/article.html?no=90270",
-      "keyword": "시장"
-    },
-    {
-      "id": "73ed27758d7fd3b0",
-      "title": "“싸다고 자주 구워 먹었는데”…두 마리에 1만2000원 육박한 ‘이 생선...",
-      "summary": "농산물유통정보(KAMIS)에 따르면 지난 27일 기준 수입산 염장 고등어(대) 한 손(두 마리)의 평균 소매가격은... 이마트는 이달 26일부터 다음 달 중순까지 국산 간고등어를 평균 시세보다 30% 낮은 가격에 판매하는...",
-      "source": "biz.heraldcorp.com",
-      "publishedAt": "2026-11-30T11:02:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/016/0002730590?sid=101",
-      "originallink": "https://biz.heraldcorp.com/article/10954439?ref=naver",
-      "keyword": "시장"
-    },
-    {
-      "id": "56c3e4c2325ba236",
-      "title": "‘배춧값 폭락’에 산지 울상…무안군 공직자, 6t 사주기 팔 걷어",
-      "summary": "수취 가격을 높였다. 한국농수산식품유통공사(aT) 농산물유통정보 등에 따르면 올해 가을배추는 양호한... 최근 도매가격은 지난해보다 42%, 평년보다 32% 낮은 수준으로 곤두박질쳤다. 또 가락시장 기준 10㎏ 상품...",
-      "source": "seoul.co.kr",
-      "publishedAt": "2026-11-30T04:49:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/081/0003704451?sid=100",
-      "originallink": "https://www.seoul.co.kr/news/publicnews/2026/11/30/20261130500146?wlog_tag3=naver",
-      "keyword": "배추"
-    },
-    {
-      "id": "0047a0ac072ca8d8",
-      "title": "[2026년 11월 5주] 주요 농산물 경락가 상승·하락 품목 - 쌈배추·수박...",
-      "summary": "서울 가락동 농수산물 도매시장의 주요 농산물 거래 가격은 출하량 변동과 주산지 작황에 따라 품목별로 등락을 거듭하고 있다. 이에 본지는 지난 23일부터 30일까지 한 주간 거래된 엽근채소, 양념채소...",
-      "source": "aflnews.co.kr",
-      "publishedAt": "2026-11-30T04:34:00.000Z",
-      "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=332787",
-      "originallink": "https://www.aflnews.co.kr/news/articleView.html?idxno=332787",
-      "keyword": "배추"
-    },
-    {
-      "id": "2ce840635b6272e8",
-      "title": "[뉴스 따라잡기] 전국농민대회 \"농산물 가격보장·유통개혁·농협개혁\"...",
-      "summary": "주요 농산물 품목에 대해 매달 발표한 가격 예측 441건 중 199건(45.1%)이 실제 도매가격과 10% 이상 차이를... 주요 농산물의 시장가격이 기준가격 아래로 떨어질 경우에 정부가 생산자에게 그 차액의 전부 또는 일부를...",
-      "source": "youngnong.co.kr",
-      "publishedAt": "2026-11-30T02:04:00.000Z",
-      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72295",
-      "originallink": "https://www.youngnong.co.kr/news/articleView.html?idxno=72295",
-      "keyword": "시장"
-    },
-    {
-      "id": "9f4145ebf3c882f2",
-      "title": "농산물 가격폭락에 농산물가격안정제·수입안정보험 확대 촉구",
-      "summary": "배경은 농산물 가격 하락과 경기침체에 따른 소비 심리 위축이 자리하고 있는 것으로 평가된다. 실제 한국농촌경제연구원과 서울가락동농수산물도매시장 도매가격 동향 자료를 보면 올해 주요 노지채소와 과수는 극심한...",
-      "source": "aflnews.co.kr",
-      "publishedAt": "2026-11-29T22:00:00.000Z",
-      "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=332702",
-      "originallink": "https://www.aflnews.co.kr/news/articleView.html?idxno=332702",
-      "keyword": "시장"
-    },
-    {
-      "id": "ba1a101eb837b4bd",
-      "title": "김장철 본격 돌입…전남광주, 재료 가격 '희비'",
-      "summary": "29일 한국농수산식품유통공사(aT)의 농산물 거래동향 및 가격정보에 따르면 올해 얼갈이배추 4㎏ 상품 기준... 반면 김장 양념에 사용되는 생강은 월평균 가격 하락에도 최근 들어 뚜렷한 상승세를 나타내고 있다. 국산...",
-      "source": "namdonews.com",
-      "publishedAt": "2026-11-29T06:38:00.000Z",
-      "link": "https://www.namdonews.com/news/articleView.html?idxno=930730",
-      "originallink": "https://www.namdonews.com/news/articleView.html?idxno=930730",
-      "keyword": "배추"
-    },
-    {
-      "id": "8c74b943e35d66db",
-      "title": "김장철 무·배추값 폭락…고양 농민들 \"수확할수록 손해\"",
-      "summary": "가격 하락은 농산물 거래에도 영향을 미치고 있다. 판로를 확보하지 못한 농가는 물론 사전에 계약을... 지난해 무·배추 가격 상승으로 다른 작물을 재배하던 농민들까지 무 농사에 뛰어든 것이 올해 공급 과잉의 한...",
-      "source": "shinailbo.co.kr",
-      "publishedAt": "2026-11-29T04:56:00.000Z",
-      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088960",
-      "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088960",
-      "keyword": "배추"
-    },
-    {
-      "id": "5ebd62218f15b9e4",
-      "title": "'데이터 경매장' 구축한 대전중앙청과, 우수도매시장 농식품부 장관상",
-      "summary": "대전중앙청과는 지난 19~20일 서울 포포인츠 바이 쉐라톤 구로호텔에서 열린 '2026년 농산물도매시장... 이상 가격 품목을 화면에 자동 표시하는 기능을 구현했으며, 지난 10월부터는 배추·무·양파·마늘·건고추 등 주요...",
-      "source": "aflnews.co.kr",
-      "publishedAt": "2026-11-27T10:56:00.000Z",
-      "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=332664",
-      "originallink": "https://www.aflnews.co.kr/news/articleView.html?idxno=332664",
-      "keyword": "배추"
-    },
-    {
-      "id": "26043efe63ee2836",
-      "title": "비료값 36% 뛰었는데 내년 보조예산 0원…\"304억 반영해야\"",
-      "summary": "같은 기간 영농광열비는 25.9%, 영농자재비는 10.2% 상승했다. 농가 판매가격을 농업투입재 가격으로 나눠 산출하는 농가경영조건지수는 84.6으로 전년 동기 대비 8.6% 하락했다. 무기질비료 가격보조 및 수급안정 사업은...",
-      "source": "newsis.com",
-      "publishedAt": "2026-11-27T02:08:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/003/0014349013?sid=101",
-      "originallink": "https://www.newsis.com/view/NISX20261127_0003885464",
-      "keyword": "수급"
     }
   ]
 }
