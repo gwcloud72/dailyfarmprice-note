@@ -2,11 +2,61 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "farm",
-    "updatedAt": "2026-12-03T21:40:52.360Z",
+    "updatedAt": "2026-12-05T03:50:01.039Z",
     "queryCount": 4,
     "itemCount": 16
   },
   "items": [
+    {
+      "id": "22f83ce2e250e937",
+      "title": "이란전쟁 석유대란, 중국은 왜 흔들리지 않나",
+      "summary": "에너지 수급을 유지하고 있다. 미국과 유럽 등 주요 경제권이 에너지 가격 급등과 인플레이션 압력에... 에너지 가격 상승은 제조업 생산비와 물류비, 농산물 가격 등을 끌어올리며 세계 경제 전반으로 확산하고 있다....",
+      "source": "4th.kr",
+      "publishedAt": "2026-12-05T00:28:00.000Z",
+      "link": "http://www.4th.kr/news/articleView.html?idxno=2123492",
+      "originallink": "http://www.4th.kr/news/articleView.html?idxno=2123492",
+      "keyword": "수급"
+    },
+    {
+      "id": "36ebe5ba1acc3da3",
+      "title": "보조금 역대급 늘렸는데도 소득 15% 깎인 미국 농가, 연료비·축산 부진...",
+      "summary": "물가 상승분을 반영한 실질 순농가소득은 249억 달러(약 32조 7828억 원) 줄어 감소율이 14.8%에 이른다.... 압박과 수급 변화가 국제 농산물 시장 가격에 어떻게 반영될지 시장의 시선이 쏠리고 있다. 심완섭...",
+      "source": "g-enews.com",
+      "publishedAt": "2026-12-04T23:26:00.000Z",
+      "link": "https://www.g-enews.com/view.php?ud=202612050809452986fda4f5ab74_1",
+      "originallink": "https://www.g-enews.com/view.php?ud=202612050809452986fda4f5ab74_1",
+      "keyword": "수급"
+    },
+    {
+      "id": "c35c7d54d8eca7ea",
+      "title": "온라인 플랫폼 통해 포도 직거래 선도…청년농 이규호 씨 대상 영예",
+      "summary": "이와 함께 혁신기업 최우수상은 올해 가락동 농수산물도매시장에 첫 도입한 '출하비용보전제'를 적극적으로 운영 중인 '중앙청과'에 돌아갔다. 출하비용보전제는 농산물 도매가격이 급락해도 출하자들이 최소한의...",
+      "source": "agrinet.co.kr",
+      "publishedAt": "2026-12-04T09:56:00.000Z",
+      "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409459",
+      "originallink": "https://www.agrinet.co.kr/news/articleView.html?idxno=409459",
+      "keyword": "시장"
+    },
+    {
+      "id": "1f3cc20c91251da3",
+      "title": "이개호·서삼석·문금주 의원, 한농연 국정감사 우수의원상 수상",
+      "summary": "농산물 수급 안정 등 주요 농정 현안을 다루고 농업 현장의 목소리가 정부 정책에 반영될 수 있도록 국정감사를 이끈 점을 인정받았다. 문 의원(고흥·보성·장흥·강진)은 농산물 가격 하락과 생산비 상승에 따른 농가 경영...",
+      "source": "mt.co.kr",
+      "publishedAt": "2026-12-04T08:46:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/008/0005451011?sid=102",
+      "originallink": "https://www.mt.co.kr/policy/2026/12/04/2026120417210227457",
+      "keyword": "수급"
+    },
+    {
+      "id": "1aa37c4b818d5bc3",
+      "title": "[단독] 공정위 '도매법인 수집·판매 허용' 주장에 농식품부·기재부는...",
+      "summary": "가락시장을 비롯한 공영도매시장의 도매시장법인을 독과점 구조로 규정하고, 도매법인의 농산물 수집... 진단에서 출발한 규제 완화가 자칫 산지 출하 농가의 판로 위축과 가격 폭락으로 이어질까 우려된다\"고 전했다.",
+      "source": "farminsight.net",
+      "publishedAt": "2026-12-04T01:44:00.000Z",
+      "link": "https://www.farminsight.net/news/articleView.html?idxno=17317",
+      "originallink": "https://www.farminsight.net/news/articleView.html?idxno=17317",
+      "keyword": "시장"
+    },
     {
       "id": "5d070df30310eed2",
       "title": "중앙청과, '2026 농산물유통 혁신대전' 최우수상 수상",
@@ -88,36 +138,6 @@
       "keyword": "시장"
     },
     {
-      "id": "37a70e642b84893c",
-      "title": "대아청과, 고창 김장 농산물 소비촉진 나눔행사 개최",
-      "summary": "서울 가락시장 도매시장법인 대아청과(대표이사 이상용)가 김장 농산물 소비촉진과 산지 생산농가 지원을... 이번 행사는 배추 작황 호조에 따른 생산량 증가와 가격 하락으로 어려움을 겪는 고창지역 생산농가를 돕고...",
-      "source": "amnews.co.kr",
-      "publishedAt": "2026-12-03T02:48:00.000Z",
-      "link": "http://www.amnews.co.kr/news/articleView.html?idxno=75967",
-      "originallink": "http://www.amnews.co.kr/news/articleView.html?idxno=75967",
-      "keyword": "배추"
-    },
-    {
-      "id": "7ab776249ff87766",
-      "title": "가락시장 중앙청과, 출하비용보전제로 농가 경영안정 지원",
-      "summary": "가락시장 도매법인 ㈜중앙청과(대표 이원석)가 운영하는 '출하비용보전제'가 대표적인 사례다. 중앙청과는 농산물 가격이 급락할 경우 출하자가 최소한의 운송비와 포장비 등을 회수할 수 있도록 자체 재원으로 일정...",
-      "source": "amnews.co.kr",
-      "publishedAt": "2026-12-03T02:30:00.000Z",
-      "link": "http://www.amnews.co.kr/news/articleView.html?idxno=75961",
-      "originallink": "http://www.amnews.co.kr/news/articleView.html?idxno=75961",
-      "keyword": "시장"
-    },
-    {
-      "id": "2ec716d361d7caa5",
-      "title": "유통 기준 위반 제주 감귤 시장 적발 잇따라",
-      "summary": "감귤 가격 안정화를 위해 선과장과 농민들의 각별한 주의가 필요한 상황이다. 제주도는 지난 2일부터 3일까지 서울 가락농수산물도매시장과 강서농산물도매시장에서 합동 지도·단속을 펼쳐 총 1건·200㎏의 위반사항을...",
-      "source": "jejudomin.co.kr",
-      "publishedAt": "2026-12-03T01:10:00.000Z",
-      "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403020",
-      "originallink": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403020",
-      "keyword": "시장"
-    },
-    {
       "id": "be370b7bc97a51eb",
       "title": "엘니뇨·전쟁·생산비 상승…내년 글로벌 농산물 가격 오른다",
       "summary": "앨런은 \"팜유 수급이 빠르게 빠듯해지고 있으며 설탕 공급 부족분은 700만t을 넘어설 수 있다\"고 전망했다.... 다만 내년 농산물 시장은 공급 감소와 생산비 상승뿐 아니라 강달러와 가격 하락에 베팅한 투자자들의...",
@@ -145,26 +165,6 @@
       "publishedAt": "2026-12-03T00:28:00.000Z",
       "link": "https://n.news.naver.com/mnews/article/056/0012306065?sid=104",
       "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729043&ref=A",
-      "keyword": "수급"
-    },
-    {
-      "id": "e3701688f2efb496",
-      "title": "내년 글로벌 농작물값 상승…기상이변·전쟁·비용 '삼각파도'",
-      "summary": "경색도 농산물 가격 상승의 요인으로 지목했다. 중동산 석유의 주요 수송로인 호르무즈 해협에서는 미국과... 앨런은 팜유의 수급 균형이 \"(공급량 부족으로) 매우 빠르게 빠듯해지고 있다\"며 \"설탕 부족분이 700만t을...",
-      "source": "yna.co.kr",
-      "publishedAt": "2026-12-03T00:12:00.000Z",
-      "link": "https://n.news.naver.com/mnews/article/001/0016477798?sid=101",
-      "originallink": "https://www.yna.co.kr/view/AKR20261203027900009?input=1195m",
-      "keyword": "수급"
-    },
-    {
-      "id": "abe2201a2d88cffa",
-      "title": "바일러 4% 상승·탑 웰스 146% 폭등…농우바이오·아시아종묘도 움직일...",
-      "summary": "반면 돌은 0.70% 하락했고 리모네이라는 3.90% 떨어졌다. 크레수드도 1.68% 내렸다. 농산물 생산·유통 기업들이 일제히 상승한 것은 아니라는 점에서 개별 기업의 실적과 원자재 가격, 생산비용 등을 구분해 살펴볼 필요가...",
-      "source": "pinpointnews.co.kr",
-      "publishedAt": "2026-12-02T22:22:00.000Z",
-      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510629",
-      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510629",
       "keyword": "수급"
     }
   ]
