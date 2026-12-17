@@ -2,11 +2,41 @@
   "metadata": {
     "source": "naver-search-news",
     "target": "farm",
-    "updatedAt": "2026-12-16T10:01:36.367Z",
+    "updatedAt": "2026-12-17T02:31:07.461Z",
     "queryCount": 4,
     "itemCount": 16
   },
   "items": [
+    {
+      "id": "aea6c56489c09461",
+      "title": "칠면조값 사상 최고, 햄·계란은 하락…美 크리스마스 밥상 '희비'",
+      "summary": "21% 하락했다. 식료품 가격 상승이 모든 품목에 동일하게 나타나는 것은 아니다. 공급 부족으로 가격이 오른... 반면 소고기 부위나 신선 농산물은 할인 폭이 상대적으로 작아 가격 상승의 영향을 더 직접적으로 받을 수...",
+      "source": "newsis.com",
+      "publishedAt": "2026-12-17T02:26:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/003/0014389507?sid=104",
+      "originallink": "https://www.newsis.com/view/NISX20261217_0003912787",
+      "keyword": "수급"
+    },
+    {
+      "id": "cd3d0514f3580dd0",
+      "title": "팜유·카카오 어쩌나… ‘슈퍼 엘니뇨’에 식품업계 긴장",
+      "summary": "주요 산지의 작황 악화로 원재료 가격이 다시 상승할 경우 원가 부담 완화에도 제동이 걸릴 수 있다. 롯데웰푸드 관계자는 “상황을 지켜봐야겠지만 당장 수급 차질이 생기는 건 아닌 것으로 파악하고 있다”고...",
+      "source": "kmib.co.kr",
+      "publishedAt": "2026-12-16T17:36:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/005/0001891778?sid=101",
+      "originallink": "https://www.kmib.co.kr/article/20261216502307",
+      "keyword": "수급"
+    },
+    {
+      "id": "9807b011154d0527",
+      "title": "\"코 막고라도 엔비디아 보유해야\"…메모리는 여전히 불안[박신영의 개장...",
+      "summary": "양국 정상은 반도체 이외에도 희토류, 농산물 구매, 양국 교역을 관리하기 위한 새로운 위원회 등을... 모건스탠리 “메모리 하락 사이클 우려…HBM 가격은 두 배 상승” 월가에서 메모리 반도체 시장이 이미 하락...",
+      "source": "hankyung.com",
+      "publishedAt": "2026-12-16T15:46:00.000Z",
+      "link": "https://n.news.naver.com/mnews/article/015/0005366661?sid=104",
+      "originallink": "https://www.hankyung.com/article/202612174948i",
+      "keyword": "수급"
+    },
     {
       "id": "c0ccdf29aca258d6",
       "title": "토마토값 떨어졌는데… 바이러스 변수에 버거업계 긴장",
@@ -98,19 +128,9 @@
       "keyword": "양파"
     },
     {
-      "id": "753fb902dae5fd7e",
-      "title": "대상·CJ제일제당·동원F&B…배추값 하락이 불러온 김치값의 착시",
-      "summary": "하락에도 나머지 김장재료비는 0.8% 감소 전체 제조 관련 비용 중 배추 비중 약 27%…인건비 22.1% 임금 상승... 농산물 가격 하락이 소비자에게 얼마나 반영됐는지는 제조사의 원재료 조달부터 유통업체의 최종...",
-      "source": "sateconomy.co.kr",
-      "publishedAt": "2026-12-15T20:26:00.000Z",
-      "link": "https://sateconomy.co.kr/news/view/1065557357586957",
-      "originallink": "https://sateconomy.co.kr/news/view/1065557357586957",
-      "keyword": "배추"
-    },
-    {
       "id": "94549bd70b72a4a7",
       "title": "배추 -49% 토마토 -45% 무 -28%…농민들 “쌀 빼고 가격 다 내려갔다”",
-      "summary": "농산물 가격 하락에 생산비 급등까지 겹쳤다. 농경연에 따르면 올해 3분기 쌀 농가판매가격은 전년 동기 대비 6.8% 상승했지만 채소(-7.5%), 과일(-10.0%), 두류 및 잡곡(-22.3%) 등은 큰 폭으로 떨어졌다. 농촌에서 ‘쌀 빼고는...",
+      "summary": "끌어내린 농산물이 내년에는 물가 불안의 복병이 될 수 있다는 우려가 나온다. 15일 한국농촌경제연구원(농경연) 농업관측통계시스템에 따르면 이달 서울 가락시장에서 거래된 배추의 평균 도매가격은 10㎏당...",
       "source": "joongang.co.kr",
       "publishedAt": "2026-12-15T15:03:00.000Z",
       "link": "https://n.news.naver.com/mnews/article/025/0003572802?sid=101",
@@ -130,7 +150,7 @@
     {
       "id": "4affdad0ebac0646",
       "title": "배추값 반토막, 비료값 36% 급등…내년 밥상 물가 ‘부메랑’ 될까",
-      "summary": "엎친 데 덮친 격으로 농산물 가격 하락에 생산비까지 올랐다. 농경연에 따르면 올해 3분기 쌀 농가판매가격은 전년 동기 대비 6.8% 상승했지만 채소(-7.5%), 과일(-10.0%), 두류 및 잡곡(-22.3%) 등은 크게 떨어졌다. 농촌에서...",
+      "summary": "끌어내린 농산물이 내년에는 물가 불안의 복병이 될 수 있다는 우려가 나온다. 15일 한국농촌경제연구원(농경연) 농업관측통계시스템에 따르면 이달 서울 가락시장에서 거래된 배추의 평균 도매가격은 10㎏당...",
       "source": "joongang.co.kr",
       "publishedAt": "2026-12-15T07:57:00.000Z",
       "link": "https://n.news.naver.com/mnews/article/025/0003572707?sid=101",
@@ -146,26 +166,6 @@
       "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409742",
       "originallink": "https://www.agrinet.co.kr/news/articleView.html?idxno=409742",
       "keyword": "무"
-    },
-    {
-      "id": "9f860a444819dbc3",
-      "title": "[2026년 12월 3주] 주요 농산물 경락가 상승·하락 품목 - 감귤 온주·감...",
-      "summary": "서울 가락동 농수산물 도매시장의 주요 농산물 거래 가격은 출하량 변동과 주산지 작황에 따라 품목별로 등락을 거듭하고 있다. 이에 본지는 지난 7일부터 14일까지 한 주간 거래된 엽근채소, 양념채소...",
-      "source": "aflnews.co.kr",
-      "publishedAt": "2026-12-15T02:44:00.000Z",
-      "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=333724",
-      "originallink": "https://www.aflnews.co.kr/news/articleView.html?idxno=333724",
-      "keyword": "시장"
-    },
-    {
-      "id": "aa1de5af7912fd8d",
-      "title": "우박 피해 '제주 겨울무' 생산량 감소에도 약세…수급 안정 총력",
-      "summary": "전망됐지만, 가격약세가 지속되자 제주도가 겨울무 수급 안정에 나선다. 제주농산물수급관리센터에... 서울 가락시장 겨울무 평균 경매가격은 지난 9일 20kg 상품 기준 9127원으로 전년 동기 1만2845원보다 28.9% 하락했다....",
-      "source": "agrinet.co.kr",
-      "publishedAt": "2026-12-15T01:38:00.000Z",
-      "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409706",
-      "originallink": "https://www.agrinet.co.kr/news/articleView.html?idxno=409706",
-      "keyword": "시장"
     }
   ]
 }
